@@ -1,1 +1,4 @@
-# Video prueba exploratoria Crear tag
+# Grupo 42
+
+* Johan Daniel Erazo
+* Santiago Sierra Rassa
