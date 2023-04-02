@@ -1,0 +1,1 @@
+# Prueba exploratoria de crear tag en la aplicación Ghost
