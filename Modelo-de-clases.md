@@ -1,4 +1,5 @@
 # Aplicación GHOST
 
-![ClaseModel](https://user-images.githubusercontent.com/129611358/229399831-fd57693c-a4db-47a9-8220-c999c501c188.jpeg)
+
+![class-diagram](https://user-images.githubusercontent.com/129611358/229400012-db49f984-0b48-46d6-8cd8-ac9f44532096.png)
 
